@@ -1,0 +1,6 @@
+group,employees,leavers,stayers,attrition_rate_pct
+0-1 years,215,75,140,34.88
+2-3 years,255,47,208,18.43
+4-6 years,382,49,333,12.83
+7-10 years,372,46,326,12.37
+11+ years,246,20,226,8.13

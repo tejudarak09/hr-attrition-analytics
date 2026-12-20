@@ -1,0 +1,4 @@
+group,employees,leavers,stayers,attrition_rate_pct
+Travel_Frequently,277,69,208,24.91
+Travel_Rarely,1043,156,887,14.96
+Non-Travel,150,12,138,8.0

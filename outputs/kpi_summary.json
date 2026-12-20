@@ -1,0 +1,134 @@
+{
+  "dataset": "IBM HR Analytics Employee Attrition & Performance (fictional sample data created by IBM data scientists)",
+  "employees": 1470,
+  "columns_in_raw_file": 35,
+  "leavers": 237,
+  "stayers": 1233,
+  "overall_attrition_rate_pct": 16.12,
+  "missing_values_in_raw_file": 0,
+  "highest_attrition_department": {
+    "group": "Sales",
+    "employees": 446,
+    "leavers": 92,
+    "stayers": 354,
+    "attrition_rate_pct": 20.63
+  },
+  "highest_attrition_job_role": {
+    "group": "Sales Representative",
+    "employees": 83,
+    "leavers": 33,
+    "stayers": 50,
+    "attrition_rate_pct": 39.76
+  },
+  "lowest_attrition_job_role": {
+    "group": "Research Director",
+    "employees": 80,
+    "leavers": 2,
+    "stayers": 78,
+    "attrition_rate_pct": 2.5
+  },
+  "overtime_yes_attrition_rate_pct": 30.53,
+  "overtime_no_attrition_rate_pct": 10.44,
+  "tenure_0_1_years_attrition_rate_pct": 34.88,
+  "salary_under_3000_attrition_rate_pct": 28.61,
+  "salary_12000_plus_attrition_rate_pct": 5.64,
+  "median_monthly_income_leavers": 3202.0,
+  "median_monthly_income_stayers": 5204.0,
+  "median_age_leavers": 32.0,
+  "median_age_stayers": 36.0,
+  "model_logistic_regression": {
+    "train_rows": 1176,
+    "test_rows": 294,
+    "test_leavers": 47,
+    "accuracy": 0.7721,
+    "balanced_accuracy": 0.7265,
+    "precision": 0.378,
+    "recall": 0.6596,
+    "f1": 0.4806,
+    "roc_auc": 0.8072,
+    "majority_baseline_accuracy": 0.8401,
+    "confusion_matrix": {
+      "true_negative": 196,
+      "false_positive": 51,
+      "false_negative": 16,
+      "true_positive": 31
+    }
+  },
+  "model_top_positive_factors": [
+    {
+      "feature": "JobRole_Laboratory Technician",
+      "coefficient": 1.0903,
+      "odds_ratio": 2.9751
+    },
+    {
+      "feature": "JobRole_Sales Representative",
+      "coefficient": 0.993,
+      "odds_ratio": 2.6994
+    },
+    {
+      "feature": "BusinessTravel_Travel_Frequently",
+      "coefficient": 0.7884,
+      "odds_ratio": 2.1999
+    },
+    {
+      "feature": "OverTime_Yes",
+      "coefficient": 0.7165,
+      "odds_ratio": 2.0472
+    },
+    {
+      "feature": "JobRole_Human Resources",
+      "coefficient": 0.5307,
+      "odds_ratio": 1.7002
+    }
+  ],
+  "model_top_negative_factors": [
+    {
+      "feature": "JobRole_Research Director",
+      "coefficient": -1.3421,
+      "odds_ratio": 0.2613
+    },
+    {
+      "feature": "BusinessTravel_Non-Travel",
+      "coefficient": -1.0008,
+      "odds_ratio": 0.3676
+    },
+    {
+      "feature": "OverTime_No",
+      "coefficient": -0.8279,
+      "odds_ratio": 0.437
+    },
+    {
+      "feature": "JobRole_Healthcare Representative",
+      "coefficient": -0.5119,
+      "odds_ratio": 0.5994
+    },
+    {
+      "feature": "TotalWorkingYears",
+      "coefficient": -0.5007,
+      "odds_ratio": 0.6061
+    }
+  ],
+  "cost_of_attrition_illustrative": {
+    "assumption": "Replacement cost per leaver assumed to equal 6 months of that leaver's MonthlyIncome. This is an assumption for illustration, not a figure measured in the dataset. Currency is not stated in the dataset, so amounts are in MonthlyIncome units.",
+    "assumed_replacement_cost_months_of_income": 6,
+    "illustrative_total_cost_income_units": 6807246.0,
+    "illustrative_cost_per_leaver_income_units": 28722.56,
+    "sensitivity_scenarios": [
+      {
+        "assumed_replacement_cost_months_of_income": 3,
+        "illustrative_total_cost_income_units": 3403623.0,
+        "illustrative_cost_per_leaver_income_units": 14361.28
+      },
+      {
+        "assumed_replacement_cost_months_of_income": 6,
+        "illustrative_total_cost_income_units": 6807246.0,
+        "illustrative_cost_per_leaver_income_units": 28722.56
+      },
+      {
+        "assumed_replacement_cost_months_of_income": 12,
+        "illustrative_total_cost_income_units": 13614492.0,
+        "illustrative_cost_per_leaver_income_units": 57445.11
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+group,employees,leavers,stayers,attrition_rate_pct
+Sales Representative,83,33,50,39.76
+Laboratory Technician,259,62,197,23.94
+Human Resources,52,12,40,23.08
+Sales Executive,326,57,269,17.48
+Research Scientist,292,47,245,16.1
+Manufacturing Director,145,10,135,6.9
+Healthcare Representative,131,9,122,6.87
+Manager,102,5,97,4.9
+Research Director,80,2,78,2.5

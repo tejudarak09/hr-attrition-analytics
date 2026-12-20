@@ -1,0 +1,4 @@
+group,employees,leavers,stayers,attrition_rate_pct
+Single,470,120,350,25.53
+Married,673,84,589,12.48
+Divorced,327,33,294,10.09

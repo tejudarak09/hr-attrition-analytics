@@ -1,0 +1,5 @@
+group,employees,leavers,stayers,attrition_rate_pct
+Under 30,326,91,235,27.91
+30-39,622,89,533,14.31
+40-49,349,34,315,9.74
+50+,173,23,150,13.29
